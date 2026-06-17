@@ -1,0 +1,7 @@
+zeep
+cryptography
+pandas
+openpyxl
+python-dotenv
+requests-pkcs12
+lxml
